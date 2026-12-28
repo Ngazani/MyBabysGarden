@@ -26,7 +26,7 @@ const {
           <span /> A little something for my beautiful baby <span />
         </div>
         <Flower2 class="corner-flower" :size="25" :stroke-width="1" />
-        <h1>For u'Munyu Munyu Wami</h1>
+        <h1>For u'Bonga Wami</h1>
         <p class="subtitle">A little beauty, made just for you.</p>
       </header>
 
